@@ -1,0 +1,10 @@
+{
+  "table_name": "Associations",
+  "columns": [
+    { "name": "association_id", "type": "varchar", "length": 50, "is_primary": true },
+    { "name": "source_id", "type": "varchar", "length": 50 }, 
+    { "name": "target_id", "type": "varchar", "length": 50 }, 
+    { "name": "association_type", "type": "varchar", "length": 50 },
+    { "name": "shared_location_context", "type": "varchar", "length": 255 }
+  ]
+}   
